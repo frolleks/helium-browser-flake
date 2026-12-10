@@ -1,19 +1,19 @@
 {
-  "version": "0.22.7.1",
+  "version": "0.23.1.1",
   "packages": {
     "x86_64-linux": {
-      "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-x86_64_linux.tar.xz",
-      "hash": "sha256-eTzO/hwYkCMK3Njaf3styZPrs61gzRdZIc3Fd4IH3M0=",
-      "signatureUrl": "https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-x86_64_linux.tar.xz.asc",
-      "signatureHash": "sha256-pDRM1miAMgacVmQ+MP3T0XmhpWtI/0UErbCk/CwNYZ0=",
-      "archiveRoot": "helium-0.22.7.1-x86_64_linux"
+      "url": "https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-x86_64_linux.tar.xz",
+      "hash": "sha256-LCA5bPq+nVVFA/bHVLfWRuAV2fJgeAsJVl79h2xsV50=",
+      "signatureUrl": "https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-x86_64_linux.tar.xz.asc",
+      "signatureHash": "sha256-hCTjDy8mR6jLcdsxYuma7l7n/0gAiX0icVCM2SL9rA0=",
+      "archiveRoot": "helium-0.23.1.1-x86_64_linux"
     },
     "aarch64-linux": {
-      "url": "https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-arm64_linux.tar.xz",
-      "hash": "sha256-BYxize9KlsRrbX3sJZTOg015yk+Wagxh2Ltyc20msMs=",
-      "signatureUrl": "https://github.com/imputnet/helium-linux/releases/download/0.22.7.1/helium-0.22.7.1-arm64_linux.tar.xz.asc",
-      "signatureHash": "sha256-p+IGu5cjiRVwfq4NOjaOTBwS4Q5Xd7ScGB+lXExzGrk=",
-      "archiveRoot": "helium-0.22.7.1-arm64_linux"
+      "url": "https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-arm64_linux.tar.xz",
+      "hash": "sha256-+/csSg0rPhnc0z7wLy6Vhlz/qrqPzNiGrNta7DZlNCc=",
+      "signatureUrl": "https://github.com/imputnet/helium-linux/releases/download/0.23.1.1/helium-0.23.1.1-arm64_linux.tar.xz.asc",
+      "signatureHash": "sha256-c1tay7Zn0hHVYs+wCbBHiD2kTO3J62o9U/avuvAYWmY=",
+      "archiveRoot": "helium-0.23.1.1-arm64_linux"
     }
   }
 }
